@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "name": "Golden New Year 2027 - 2x2",
+    "src": "frames/Golden_2027_Grid.png"
+  },
+  {
+    "name": "Golden New Year 2027 - Strip",
+    "src": "frames/Golden_2027_Strip.png"
+  }
+]
