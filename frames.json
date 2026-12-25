@@ -6,5 +6,61 @@
   {
     "name": "Golden New Year 2027 - Strip",
     "src": "frames/Golden_2027_Strip.png"
+  },
+  {
+    "name": "Korean Sweet Bow - Grid",
+    "src": "frames/Korean_Sweet_Bow_Grid.png"
+  },
+  {
+    "name": "Korean Sweet Bow - Strip",
+    "src": "frames/Korean_Sweet_Bow_Strip.png"
+  },
+  {
+    "name": "Teddy Bear - Grid",
+    "src": "frames/Teddy_Bear_Grid.png"
+  },
+  {
+    "name": "Teddy Bear - Strip",
+    "src": "frames/Teddy_Bear_Strip.png"
+  },
+  {
+    "name": "Happy PT - Grid",
+    "src": "frames/Happy_PT_Grid.png"
+  },
+  {
+    "name": "Happy PT - Strip",
+    "src": "frames/Happy_PT_Strip.png"
+  },
+  {
+    "name": "Happy Birthday - Grid",
+    "src": "frames/Happy_Birthday_Grid.png"
+  },
+  {
+    "name": "Happy Birthday - Strip",
+    "src": "frames/Happy_Birthday_Strip.png"
+  },
+  {
+    "name": "Sweet Valentine - Grid",
+    "src": "frames/Sweet_Valentine_Grid.png"
+  },
+  {
+    "name": "Sweet Valentine - Strip",
+    "src": "frames/Sweet_Valentine_Strip.png"
+  },
+  {
+    "name": "Sakura Japan - Grid",
+    "src": "frames/Sakura_Japan_Grid.png"
+  },
+  {
+    "name": "Sakura Japan - Strip",
+    "src": "frames/Sakura_Japan_Strip.png"
+  },
+  {
+    "name": "Cute Christmas - Grid",
+    "src": "frames/Cute_Christmas_Grid.png"
+  },
+  {
+    "name": "Cute Christmas - Strip",
+    "src": "frames/Cute_Christmas_Strip.png"
   }
 ]
